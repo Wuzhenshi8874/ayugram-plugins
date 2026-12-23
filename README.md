@@ -10,7 +10,7 @@
 | 插件名称 | 当前版本 | 一句话介绍 | 插件文件与下载 |
 | :--- | :---: | :--- | :---: |
 | 🌐 **AI 翻译增强插件** | `v1.8.1` | 保留原生翻译白光与手感，支持 Google 双接口容灾、自定义 AI（7 大官方平台模板 + 动态拉取模型）、DeepL、Yandex、双语对照与故障自动回退！ | [查看插件](./plugins/translator/Translator.plugin) · [详情](./plugins/translator/README.md) · [Release 下载](https://github.com/Wuzhenshi8874/ayugram-plugins/releases/tag/translator-v1.8.1) |
-| ☁️ **WebDAV 云盘上传器** | `v1.8.0` | 长按 / 多选把 Telegram 视频、图片、文件一键传到 123 云盘或任意 WebDAV 网盘，还支持下载完自动备份！ | [查看插件](./plugins/webdav_123pan/webdav_123pan.plugin) · [详情](./plugins/webdav_123pan/README.md) · [Release 下载](https://github.com/Wuzhenshi8874/ayugram-plugins/releases/tag/v1.8.0) |
+| ☁️ **WebDAV 云盘上传器** | `v1.8.6` | 长按 / 多选把 Telegram 视频、图片、文件一键传到 123 云盘或任意 WebDAV 网盘，还支持下载完自动备份！ | [查看插件](./plugins/webdav_123pan/webdav_123pan.plugin) · [详情](./plugins/webdav_123pan/README.md) · [Release 下载](https://github.com/Wuzhenshi8874/ayugram-plugins/releases/download/v1.8.6/webdav_123pan.plugin) |
 
 > 🛠️ 后续还会在这个仓库里持续维护老插件、开发新的 Telegram 实用小插件，欢迎点个 ⭐ Star 蹲更新，或在 [Releases 页面](https://github.com/Wuzhenshi8874/ayugram-plugins/releases) 查看全部历史版本！
 
@@ -64,7 +64,7 @@
 <details>
 <summary><b>❓ AI 翻译常见问题（点击展开）</b></summary>
 
-* **从 v1.8.0 老版本直接覆盖升级会丢配置吗？**  
+* **从 v1.8.6 老版本直接覆盖升级会丢配置吗？**  
   完全不会！保留原插件 ID `Translator` 与全部设置键，原有配置会自动继承；如果旧版没有手动填写过「接口地址（Base URL）」，升级后重新选择平台模板或填入你的中转站地址即可。
 * **支持哪些 AI 翻译风格？**  
   内置 4 套风格预设（自然流畅 / 精准严谨 / 轻松口语 / 二次元 ACG）+ **自定义提示词**，按聊天场景自由切换。
@@ -74,7 +74,7 @@
 
 ---
 
-## ☁️ 插件二：WebDAV 云盘上传器 (`v1.8.0`)
+## ☁️ 插件二：WebDAV 云盘上传器 (`v1.8.6`)
 
 刷 Telegram 看到好视频、大文件，想存进自己网盘又懒得先保存到相册再一个个手动上传？  
 装上这个插件就够了——**在聊天里长按一下，或者开启自动备份，文件自己就会乖乖飞进你的云盘里！** ✨
@@ -101,7 +101,7 @@
 
 ### 🛠️ 3 步快速上手
 
-1. **下载安装**：前往 **[WebDAV v1.8.0 Release](https://github.com/Wuzhenshi8874/ayugram-plugins/releases/tag/v1.8.0)** 下载 [`webdav_123pan.plugin`](./plugins/webdav_123pan/webdav_123pan.plugin)，在 **AyuGram (`>= 12.5.1`)** 或 **exteraGram** 中点击安装并开启。
+1. **下载安装**：前往 **[WebDAV v1.8.6 Release](https://github.com/Wuzhenshi8874/ayugram-plugins/releases/tag/v1.8.6)** 下载 [`webdav_123pan.plugin`](./plugins/webdav_123pan/webdav_123pan.plugin)，在 **AyuGram (`>= 12.5.1`)** 或 **exteraGram** 中点击安装并开启。
 2. **填写你的 WebDAV 地址和账号**（仅保存在本机，不会发给任何第三方）：
 
 | 常见网盘 / 服务 | WebDAV 服务器地址示例 | 小提示 |
@@ -136,7 +136,7 @@
 * 🌗 **全新双语对照模式**：支持「仅译文 / 原文在上 / 译文在上」，缓存存纯译文，切换模式零额外请求秒生效（支持 `!trbi` 与弹窗快捷切换）。
 * 🎨 **极简折叠设置 + 7 大主流 AI 平台地址**：主屏精简 + 3 个清爽子页面，新增中英双语语言名、5 套翻译风格 / 自定义 Prompt，配合 `/v1/models` 动态拉取模型；智能识别中英轻度混排不浪费额度；长按消息翻译跟随当前选定引擎；后台异步脱敏日志零掉帧。
 
-### 🎉 WebDAV 云盘上传器 `v1.8.0`
+### 🎉 WebDAV 云盘上传器 `v1.8.6`
 * 🔐 **彻底开源干净**：移除源码中所有个人默认凭据与强制回填限制，支持任意标准 WebDAV 与局域网匿名服务，内置常用网盘模板。
 * ✨ **设置页大瘦身 & 传输升级**：按需折叠 + 7 个子页面；线程池分离、全链路 429 退避重试、跨域重定向、真·秒断取消与滑动窗口实时测速、Wi-Fi 自动补传、可视化历史统计与异步脱敏日志。
 
