@@ -101,7 +101,7 @@
 
 ### 🛠️ 3 步快速上手
 
-1. **下载安装**：前往 **[WebDAV v1.8.6 Release](https://github.com/Wuzhenshi8874/ayugram-plugins/releases/tag/v1.8.6)** 下载 [`webdav_123pan.plugin`](./plugins/webdav_123pan/webdav_123pan.plugin)，在 **AyuGram (`>= 12.5.1`)** 或 **exteraGram** 中点击安装并开启。
+1. **下载安装**：前往 **[WebDAV v1.8.6 Release](https://github.com/Wuzhenshi8874/ayugram-plugins/releases/tag/v1.8.6)** 下载 [`webdav_123pan.plugin`](https://github.com/Wuzhenshi8874/ayugram-plugins/releases/download/v1.8.6/webdav_123pan.plugin)，在 **AyuGram (`>= 12.5.1`)** 或 **exteraGram** 中点击安装并开启。
 2. **填写你的 WebDAV 地址和账号**（仅保存在本机，不会发给任何第三方）：
 
 | 常见网盘 / 服务 | WebDAV 服务器地址示例 | 小提示 |
