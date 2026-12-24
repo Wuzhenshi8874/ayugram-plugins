@@ -1,5 +1,8 @@
 # ☁️ WebDAV 云盘上传器
 
+**中文** | [English](README.en.md) | [Русский](README.ru.md)
+
+
 当前版本：**v1.8.6**
 
 ## [⬇️ 下载 webdav_123pan.plugin v1.8.6](https://github.com/Wuzhenshi8874/ayugram-plugins/releases/download/v1.8.6/webdav_123pan.plugin)
